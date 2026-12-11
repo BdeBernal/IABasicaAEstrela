@@ -1,29 +1,7 @@
-# Descrición
+## Modificaciones
 
-Emprega este arquivo para describir os cambios do teu proxecto.
+Tamaño del laberinto más pequeño en ***Maze.cs*** para ver y gestionar mejor el reconocimiento del camino más rápido.
 
-Utiliza o formato en markdown coas marcas básicas que aparcen no seguinte exemplo:
+Visualización de las variables *G*, *H* y *F* como se modifican en base al coste y la distancia de cada marcador en el laberinto.
 
-# Título principal
-## Subtítulo
-
-Texto normal con **negriña** e *cursiva*.
-
-- Lista 1
-- Lista 2
-
-[Ligazón](https://exemplo.com)
-
-
-```csharp
-using UnityEngine;
-
-public class OlaMundo : MonoBehaviour
-{
-    void Start()
-    {
-        Debug.Log("Ola, mundo desde C#!");
-    }
-}
-
-```
+Vídeo demostrativo en una laberinto mas sencillo como va iterando el ***PathMarker.cs*** para llegar de punto A a punto B de la forma más eficiente posible.
